@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2025.1.1),
-    on Dezember 14, 2026, at 12:10
+    on Dezember 14, 2026, at 13:21
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -431,6 +431,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     "break_end": 71,
     "catch_image": 35,
     "response": 128,
+    "feedback": 50,
     }
     # Run 'Begin Experiment' code from functions_imports
     
@@ -702,6 +703,9 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         depth=-1.0);
     
     # --- Initialize components for Routine "fix_cross" ---
+    # Run 'Begin Experiment' code from set_longer_fixcross_when_button
+    FEEDBACK_DUR = 0.3
+    feedback_color = None
     fix_cross_before = visual.TextStim(win=win, name='fix_cross_before',
         text='+',
         font='font_name',
@@ -1265,7 +1269,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         trig_fix = trigger_dict["fixation cross"]
         # Run 'Begin Routine' code from set_longer_fixcross_when_button
         this_fix_dur = fix_cross_duration + extra_fix
-        extra_fix = 0.0          # use the buffer only once
+        extra_fix = 0.0
+        this_feedback = feedback_color
+        feedback_color = None
+        fix_cross_before.color = this_feedback if this_feedback else 'white'
+        feedback_done = this_feedback is None
         # store start times for fix_cross
         fix_cross.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
         fix_cross.tStart = globalClock.getTime(format='float')
@@ -1300,8 +1308,14 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             # update/draw components on each frame
             # Run 'Each Frame' code from set_trigger_fix_cross_3
             if frameN == 0:
-                bids.trigger(trig_fix, stim=fix_cross_before, label="fix_cross_context")
-            
+                if this_feedback:
+                    bids.trigger(trigger_dict["feedback"], stim=fix_cross_before, label=f"feedback_{this_feedback}")
+                else:
+                    bids.trigger(trig_fix, stim=fix_cross_before, label="fixcross")
+            # Run 'Each Frame' code from set_longer_fixcross_when_button
+            if not feedback_done and t >= FEEDBACK_DUR:
+                fix_cross_before.color = 'white'
+                feedback_done = True
             
             # *fix_cross_before* updates
             
@@ -1619,6 +1633,11 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         
         # extra fix cross
         extra_fix = RESPONSE_BUFFER if pressed else 0.0
+        
+        if pressed:
+            feedback_color = 'green' if catch_outcome == "hit" else 'red'
+        else:
+            feedback_color = None
         # using non-slip timing so subtract the expected duration of this Routine (unless ended on request)
         if context_img_presentation.maxDurationReached:
             routineTimer.addTime(-context_img_presentation.maxDuration)

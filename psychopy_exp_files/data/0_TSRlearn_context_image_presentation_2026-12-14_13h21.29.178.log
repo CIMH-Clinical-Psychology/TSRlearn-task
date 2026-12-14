@@ -1,0 +1,829 @@
+12.8147 	INFO 	Loaded monitor calibration from ['2025_07_24 17:26']
+12.8617 	WARNING 	User requested fullscreen with size [1536  864], but screen is actually [1920, 1080]. Using actual size
+13.1680 	INFO 	Using renderer 'AMD Radeon (TM) Graphics' for graphics
+13.1680 	INFO 	OpenGL version supported by driver is 4..
+13.1966 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000166A72D0FA0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000166A72D0FD0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000166A705F460>, multiSample=False, name='window1', numSamples=2, pos=[0.0, 0.0], screen=0, size=array([1920, 1080]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+13.1967 	EXP 	window1: backgroundImage = ''
+13.1967 	EXP 	window1: backgroundFit = 'none'
+13.5712 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+13.5713 	EXP 	window1: recordFrameIntervals = False
+13.8495 	EXP 	window1: recordFrameIntervals = True
+14.0290 	EXP 	Screen (0) actual frame rate measured at 61.16Hz
+14.0290 	EXP 	window1: recordFrameIntervals = False
+14.4698 	INFO 	keyboard.Keyboard is using ptb backend.
+14.4699 	INFO 	keyboard.Keyboard is using ptb backend.
+14.4700 	INFO 	keyboard.Keyboard is using ptb backend.
+14.4700 	INFO 	keyboard.Keyboard is using ptb backend.
+14.4700 	EXP 	TSRlearn_context_image_presentation: status = STARTED
+14.5528 	EXP 	Created instruction_begin = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.03, italic=False, languageStyle='LTR', name='instruction_begin', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.5540 	EXP 	Created text_which_sequence = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='font_name', fontFiles=[], height=0.03, italic=False, languageStyle='LTR', name='text_which_sequence', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.5593 	EXP 	Created fix_cross_before = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='font_name', fontFiles=[], height=0.03, italic=False, languageStyle='LTR', name='fix_cross_before', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+14.5650 	EXP 	Created image = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, image='default.png', interpolate=True, mask=None, maskParams=None, name='image', opacity=1, ori=1.0, pos=array([0., 0.]), size=array([0.35, 0.35]), texRes=128.0, units='height', win=Window(...))
+14.5667 	EXP 	Created instruction_part7 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.03, italic=False, languageStyle='LTR', name='instruction_part7', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+0.0497 	INFO 	Keyboard events cleared
+0.0496 	EXP 	instruction_begin: height = 0.03
+0.0496 	EXP 	instruction_begin: height = 0.03
+0.0496 	EXP 	instruction_begin: height = 0.03
+0.0496 	EXP 	instruction_begin: text = 'Sie sehen nun die Hintergrundbilder aus\nder Aufgabe noch einmal.\nJedes Hintergrundbild wird 1,5 Sekunden\nlang gezeigt.\nSolange das Bild zu sehen ist, denken Sie bitte\nan die Bildsequenz, die zu diesem Hintergrundbild\n gehört.\n\n[Drücken Sie eine beliebige Taste, wenn Sie bereit sind.]'
+0.0496 	EXP 	instruction_begin: autoDraw = True
+1.1572 	DATA 	Mouse: Left button down, pos=(871,481)
+1.2910 	DATA 	Mouse:  Left button up, pos=(871,481)
+2.2400 	EXP 	Device response: <KeyPress from None: t=2.2101933999801986, value=r, duration=None>
+2.2418 	DATA 	Keypress: r
+2.2931 	EXP 	Device response: <KeyPress from None: t=2.2101933999801986, value=r, duration=0.07764059997862205>
+2.3127 	EXP 	instruction_begin: autoDraw = False
+2.3127 	EXP 	text_which_sequence: height = 0.03
+2.3127 	EXP 	text_which_sequence: height = 0.03
+2.3127 	EXP 	text_which_sequence: height = 0.03
+2.3127 	EXP 	text_which_sequence: text = 'Denken Sie an die zugehörige Bildsequenz!'
+2.3127 	EXP 	text_which_sequence: autoDraw = True
+2.4079 	EXP 	Device response: <KeyPress from None: t=2.3955506999627687, value=r, duration=None>
+2.4083 	DATA 	Keypress: r
+2.4766 	EXP 	Device response: <KeyPress from None: t=2.3955506999627687, value=r, duration=0.07161450001876801>
+2.5931 	EXP 	Device response: <KeyPress from None: t=2.576810900005512, value=r, duration=None>
+2.5937 	DATA 	Keypress: r
+2.6775 	EXP 	Device response: <KeyPress from None: t=2.576810900005512, value=r, duration=0.0817984999739565>
+3.0036 	DATA 	Keypress: r
+3.0198 	EXP 	Device response: <KeyPress from None: t=3.003104400006123, value=r, duration=None>
+3.0764 	EXP 	Device response: <KeyPress from None: t=3.003104400006123, value=r, duration=0.06934970000293106>
+3.2430 	EXP 	Device response: <KeyPress from None: t=3.2426900999853387, value=r, duration=None>
+3.2437 	DATA 	Keypress: r
+3.3262 	EXP 	Device response: <KeyPress from None: t=3.2426900999853387, value=r, duration=0.07136280002305284>
+3.8359 	EXP 	Imported sequences/context_localizer_00.xlsx as conditions, 108 conditions, 9 params
+3.8375 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'loc_trial': 1, 'reg_trial': 1, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.732, 'catch_onset': None, 'catch_trigger': None, 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+3.8531 	EXP 	text_which_sequence: autoDraw = False
+3.8531 	EXP 	fix_cross_before: foreColor = 'white'
+3.8531 	EXP 	fix_cross_before: autoDraw = True
+4.6612 	INFO 	Keyboard events cleared
+4.6610 	EXP 	fix_cross_before: autoDraw = False
+4.6610 	EXP 	fix_cross_before: autoDraw = False
+4.6610 	EXP 	image: ori = 0.0
+4.6610 	EXP 	image: image = 'stimuli/context_images/desert.png'
+4.6610 	EXP 	image: autoDraw = True
+6.5905 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'loc_trial': 2, 'reg_trial': 2, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.362, 'catch_onset': None, 'catch_trigger': None, 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+6.6085 	EXP 	image: autoDraw = False
+6.6085 	EXP 	fix_cross_before: foreColor = 'white'
+6.6085 	EXP 	fix_cross_before: autoDraw = True
+7.0291 	INFO 	Keyboard events cleared
+7.0290 	EXP 	fix_cross_before: autoDraw = False
+7.0290 	EXP 	fix_cross_before: autoDraw = False
+7.0290 	EXP 	image: ori = 0.0
+7.0290 	EXP 	image: image = 'stimuli/context_images/forest.png'
+7.0290 	EXP 	image: autoDraw = True
+8.9749 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'loc_trial': 3, 'reg_trial': 3, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.389, 'catch_onset': None, 'catch_trigger': None, 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+8.9907 	EXP 	image: autoDraw = False
+8.9907 	EXP 	fix_cross_before: foreColor = 'white'
+8.9907 	EXP 	fix_cross_before: autoDraw = True
+9.4353 	INFO 	Keyboard events cleared
+9.4351 	EXP 	fix_cross_before: autoDraw = False
+9.4351 	EXP 	fix_cross_before: autoDraw = False
+9.4351 	EXP 	image: ori = 0.0
+9.4351 	EXP 	image: image = 'stimuli/context_images/desert.png'
+9.4351 	EXP 	image: autoDraw = True
+9.5094 	EXP 	Device response: <KeyPress from None: t=9.502069899986964, value=r, duration=None>
+9.5100 	DATA 	Keypress: r
+9.6249 	EXP 	Device response: <KeyPress from None: t=9.502069899986964, value=r, duration=0.1117258999729529>
+11.3743 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'loc_trial': 4, 'reg_trial': 4, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.268, 'catch_onset': None, 'catch_trigger': None, 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+11.3901 	EXP 	image: autoDraw = False
+11.3901 	EXP 	fix_cross_before: foreColor = 'red'
+11.3901 	EXP 	fix_cross_before: autoDraw = True
+11.6840 	EXP 	fix_cross_before: foreColor = 'white'
+12.7302 	INFO 	Keyboard events cleared
+12.7300 	EXP 	fix_cross_before: autoDraw = False
+12.7300 	EXP 	fix_cross_before: autoDraw = False
+12.7300 	EXP 	image: ori = 0.0
+12.7300 	EXP 	image: image = 'stimuli/context_images/sea.png'
+12.7300 	EXP 	image: autoDraw = True
+13.7572 	EXP 	Device response: <KeyPress from None: t=13.75321359996451, value=r, duration=None>
+13.7577 	DATA 	Keypress: r
+13.8896 	EXP 	Device response: <KeyPress from None: t=13.75321359996451, value=r, duration=0.12169679999351501>
+14.6730 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'loc_trial': 5, 'reg_trial': 5, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.516, 'catch_onset': None, 'catch_trigger': None, 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+14.6892 	EXP 	image: autoDraw = False
+14.6892 	EXP 	fix_cross_before: foreColor = 'red'
+14.6892 	EXP 	fix_cross_before: autoDraw = True
+14.9926 	EXP 	fix_cross_before: foreColor = 'white'
+16.2548 	INFO 	Keyboard events cleared
+16.2546 	EXP 	fix_cross_before: autoDraw = False
+16.2546 	EXP 	fix_cross_before: autoDraw = False
+16.2546 	EXP 	image: ori = 0.0
+16.2546 	EXP 	image: image = 'stimuli/context_images/desert.png'
+16.2546 	EXP 	image: autoDraw = True
+17.7390 	EXP 	Device response: <KeyPress from None: t=17.732385299983434, value=r, duration=None>
+17.7398 	DATA 	Keypress: r
+17.8890 	EXP 	Device response: <KeyPress from None: t=17.732385299983434, value=r, duration=0.1418180000036955>
+18.1979 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'loc_trial': 6, 'reg_trial': 6, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.327, 'catch_onset': None, 'catch_trigger': None, 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+18.2135 	EXP 	image: autoDraw = False
+18.2135 	EXP 	fix_cross_before: foreColor = 'red'
+18.2135 	EXP 	fix_cross_before: autoDraw = True
+18.5211 	EXP 	fix_cross_before: foreColor = 'white'
+19.6079 	INFO 	Keyboard events cleared
+19.6077 	EXP 	fix_cross_before: autoDraw = False
+19.6077 	EXP 	fix_cross_before: autoDraw = False
+19.6077 	EXP 	image: ori = 0.0
+19.6077 	EXP 	image: image = 'stimuli/context_images/sea.png'
+19.6077 	EXP 	image: autoDraw = True
+21.5392 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'loc_trial': 7, 'reg_trial': 7, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.553, 'catch_onset': None, 'catch_trigger': None, 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+21.5566 	EXP 	image: autoDraw = False
+21.5566 	EXP 	fix_cross_before: foreColor = 'white'
+21.5566 	EXP 	fix_cross_before: autoDraw = True
+21.5884 	EXP 	Device response: <KeyPress from None: t=21.575760099978652, value=r, duration=None>
+21.5893 	DATA 	Keypress: r
+21.6871 	EXP 	Device response: <KeyPress from None: t=21.575760099978652, value=r, duration=0.10749379999469966>
+22.1798 	INFO 	Keyboard events cleared
+22.1796 	EXP 	fix_cross_before: autoDraw = False
+22.1796 	EXP 	fix_cross_before: autoDraw = False
+22.1796 	EXP 	image: ori = 0.0
+22.1796 	EXP 	image: image = 'stimuli/context_images/forest.png'
+22.1796 	EXP 	image: autoDraw = True
+24.1209 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'loc_trial': 8, 'reg_trial': 8, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.484, 'catch_onset': None, 'catch_trigger': None, 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+24.1363 	EXP 	image: autoDraw = False
+24.1363 	EXP 	fix_cross_before: foreColor = 'white'
+24.1363 	EXP 	fix_cross_before: autoDraw = True
+24.6971 	INFO 	Keyboard events cleared
+24.6969 	EXP 	fix_cross_before: autoDraw = False
+24.6969 	EXP 	fix_cross_before: autoDraw = False
+24.6969 	EXP 	image: ori = 0.0
+24.6969 	EXP 	image: image = 'stimuli/context_images/snow.png'
+24.6969 	EXP 	image: autoDraw = True
+26.6193 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'loc_trial': 9, 'reg_trial': 9, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.329, 'catch_onset': None, 'catch_trigger': None, 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+26.6327 	EXP 	image: autoDraw = False
+26.6327 	EXP 	fix_cross_before: foreColor = 'white'
+26.6327 	EXP 	fix_cross_before: autoDraw = True
+27.0275 	INFO 	Keyboard events cleared
+27.0273 	EXP 	fix_cross_before: autoDraw = False
+27.0273 	EXP 	fix_cross_before: autoDraw = False
+27.0273 	EXP 	image: ori = 0.0
+27.0273 	EXP 	image: image = 'stimuli/context_images/sea.png'
+27.0273 	EXP 	image: autoDraw = True
+28.9686 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'loc_trial': 10, 'reg_trial': 10, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.281, 'catch_onset': None, 'catch_trigger': None, 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+28.9844 	EXP 	image: autoDraw = False
+28.9844 	EXP 	fix_cross_before: foreColor = 'white'
+28.9844 	EXP 	fix_cross_before: autoDraw = True
+29.3237 	INFO 	Keyboard events cleared
+29.3235 	EXP 	fix_cross_before: autoDraw = False
+29.3235 	EXP 	fix_cross_before: autoDraw = False
+29.3235 	EXP 	image: ori = 0.0
+29.3235 	EXP 	image: image = 'stimuli/context_images/snow.png'
+29.3235 	EXP 	image: autoDraw = True
+29.8652 	EXP 	Device response: <KeyPress from None: t=29.859350399987306, value=r, duration=None>
+29.8656 	DATA 	Keypress: r
+30.0191 	EXP 	Device response: <KeyPress from None: t=29.859350399987306, value=r, duration=0.1459440999897197>
+31.2670 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'loc_trial': 11, 'reg_trial': 11, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.564, 'catch_onset': None, 'catch_trigger': None, 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+31.2785 	EXP 	image: autoDraw = False
+31.2785 	EXP 	fix_cross_before: foreColor = 'red'
+31.2785 	EXP 	fix_cross_before: autoDraw = True
+31.5837 	EXP 	fix_cross_before: foreColor = 'white'
+32.8965 	INFO 	Keyboard events cleared
+32.8964 	EXP 	fix_cross_before: autoDraw = False
+32.8964 	EXP 	fix_cross_before: autoDraw = False
+32.8964 	EXP 	image: ori = 0.0
+32.8964 	EXP 	image: image = 'stimuli/context_images/sea.png'
+32.8964 	EXP 	image: autoDraw = True
+34.8339 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'loc_trial': 12, 'reg_trial': 12, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.311, 'catch_onset': None, 'catch_trigger': None, 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+34.8496 	EXP 	image: autoDraw = False
+34.8496 	EXP 	fix_cross_before: foreColor = 'white'
+34.8496 	EXP 	fix_cross_before: autoDraw = True
+35.2262 	INFO 	Keyboard events cleared
+35.2260 	EXP 	fix_cross_before: autoDraw = False
+35.2260 	EXP 	fix_cross_before: autoDraw = False
+35.2260 	EXP 	image: ori = 0.0
+35.2260 	EXP 	image: image = 'stimuli/context_images/forest.png'
+35.2260 	EXP 	image: autoDraw = True
+37.1674 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'loc_trial': 13, 'reg_trial': 13, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.426, 'catch_onset': None, 'catch_trigger': None, 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+37.1813 	EXP 	image: autoDraw = False
+37.1813 	EXP 	fix_cross_before: foreColor = 'white'
+37.1813 	EXP 	fix_cross_before: autoDraw = True
+37.6755 	INFO 	Keyboard events cleared
+37.6753 	EXP 	fix_cross_before: autoDraw = False
+37.6753 	EXP 	fix_cross_before: autoDraw = False
+37.6753 	EXP 	image: ori = 0.0
+37.6753 	EXP 	image: image = 'stimuli/context_images/snow.png'
+37.6753 	EXP 	image: autoDraw = True
+39.6083 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'loc_trial': 14, 'reg_trial': 14, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.544, 'catch_onset': None, 'catch_trigger': None, 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+39.6239 	EXP 	image: autoDraw = False
+39.6239 	EXP 	fix_cross_before: foreColor = 'white'
+39.6239 	EXP 	fix_cross_before: autoDraw = True
+40.2403 	INFO 	Keyboard events cleared
+40.2401 	EXP 	fix_cross_before: autoDraw = False
+40.2401 	EXP 	fix_cross_before: autoDraw = False
+40.2401 	EXP 	image: ori = 0.0
+40.2401 	EXP 	image: image = 'stimuli/context_images/forest.png'
+40.2401 	EXP 	image: autoDraw = True
+42.1648 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'loc_trial': 15, 'reg_trial': 15, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.48, 'catch_onset': None, 'catch_trigger': None, 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+42.1801 	EXP 	image: autoDraw = False
+42.1801 	EXP 	fix_cross_before: foreColor = 'white'
+42.1801 	EXP 	fix_cross_before: autoDraw = True
+42.7229 	INFO 	Keyboard events cleared
+42.7227 	EXP 	fix_cross_before: autoDraw = False
+42.7227 	EXP 	fix_cross_before: autoDraw = False
+42.7227 	EXP 	image: ori = 0.0
+42.7227 	EXP 	image: image = 'stimuli/context_images/desert.png'
+42.7227 	EXP 	image: autoDraw = True
+44.6607 	EXP 	New trial (rep=0, index=15): <Trial 15 (15 in rep 0) data={'loc_trial': 16, 'reg_trial': 16, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.659, 'catch_onset': None, 'catch_trigger': None, 'thisN': 15, 'thisTrialN': 15, 'thisRepN': 0}>
+44.6797 	EXP 	image: autoDraw = False
+44.6797 	EXP 	fix_cross_before: foreColor = 'white'
+44.6797 	EXP 	fix_cross_before: autoDraw = True
+45.4070 	INFO 	Keyboard events cleared
+45.4068 	EXP 	fix_cross_before: autoDraw = False
+45.4068 	EXP 	fix_cross_before: autoDraw = False
+45.4068 	EXP 	image: ori = 0.0
+45.4068 	EXP 	image: image = 'stimuli/context_images/snow.png'
+45.4068 	EXP 	image: autoDraw = True
+47.3479 	EXP 	New trial (rep=0, index=16): <Trial 16 (16 in rep 0) data={'loc_trial': 17, 'reg_trial': 17, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.692, 'catch_onset': None, 'catch_trigger': None, 'thisN': 16, 'thisTrialN': 16, 'thisRepN': 0}>
+47.3632 	EXP 	image: autoDraw = False
+47.3632 	EXP 	fix_cross_before: foreColor = 'white'
+47.3632 	EXP 	fix_cross_before: autoDraw = True
+48.1283 	INFO 	Keyboard events cleared
+48.1280 	EXP 	fix_cross_before: autoDraw = False
+48.1280 	EXP 	fix_cross_before: autoDraw = False
+48.1280 	EXP 	image: ori = 0.0
+48.1280 	EXP 	image: image = 'stimuli/context_images/desert.png'
+48.1280 	EXP 	image: autoDraw = True
+50.0625 	EXP 	New trial (rep=0, index=17): <Trial 17 (17 in rep 0) data={'loc_trial': 18, 'reg_trial': None, 'is_catch': 1, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.585, 'catch_onset': 1.204, 'catch_trigger': 35, 'thisN': 17, 'thisTrialN': 17, 'thisRepN': 0}>
+50.0767 	EXP 	image: autoDraw = False
+50.0767 	EXP 	fix_cross_before: foreColor = 'white'
+50.0767 	EXP 	fix_cross_before: autoDraw = True
+50.7507 	INFO 	Keyboard events cleared
+50.7505 	EXP 	fix_cross_before: autoDraw = False
+50.7505 	EXP 	fix_cross_before: autoDraw = False
+50.7505 	EXP 	image: ori = 180.0
+50.7505 	EXP 	image: image = 'stimuli/context_images/snow.png'
+50.7505 	EXP 	image: autoDraw = True
+52.6785 	EXP 	New trial (rep=0, index=18): <Trial 18 (18 in rep 0) data={'loc_trial': 19, 'reg_trial': 18, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.617, 'catch_onset': None, 'catch_trigger': None, 'thisN': 18, 'thisTrialN': 18, 'thisRepN': 0}>
+52.6932 	EXP 	image: autoDraw = False
+52.6932 	EXP 	fix_cross_before: foreColor = 'white'
+52.6932 	EXP 	fix_cross_before: autoDraw = True
+53.3631 	INFO 	Keyboard events cleared
+53.3629 	EXP 	fix_cross_before: autoDraw = False
+53.3629 	EXP 	fix_cross_before: autoDraw = False
+53.3629 	EXP 	image: ori = 0.0
+53.3629 	EXP 	image: image = 'stimuli/context_images/sea.png'
+53.3629 	EXP 	image: autoDraw = True
+55.3044 	EXP 	New trial (rep=0, index=19): <Trial 19 (19 in rep 0) data={'loc_trial': 20, 'reg_trial': 19, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.695, 'catch_onset': None, 'catch_trigger': None, 'thisN': 19, 'thisTrialN': 19, 'thisRepN': 0}>
+55.3201 	EXP 	image: autoDraw = False
+55.3201 	EXP 	fix_cross_before: foreColor = 'white'
+55.3201 	EXP 	fix_cross_before: autoDraw = True
+56.0642 	INFO 	Keyboard events cleared
+56.0641 	EXP 	fix_cross_before: autoDraw = False
+56.0641 	EXP 	fix_cross_before: autoDraw = False
+56.0641 	EXP 	image: ori = 0.0
+56.0641 	EXP 	image: image = 'stimuli/context_images/forest.png'
+56.0641 	EXP 	image: autoDraw = True
+58.0109 	EXP 	New trial (rep=0, index=20): <Trial 20 (20 in rep 0) data={'loc_trial': 21, 'reg_trial': 20, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.341, 'catch_onset': None, 'catch_trigger': None, 'thisN': 20, 'thisTrialN': 20, 'thisRepN': 0}>
+58.0259 	EXP 	image: autoDraw = False
+58.0259 	EXP 	fix_cross_before: foreColor = 'white'
+58.0259 	EXP 	fix_cross_before: autoDraw = True
+58.4320 	INFO 	Keyboard events cleared
+58.4318 	EXP 	fix_cross_before: autoDraw = False
+58.4318 	EXP 	fix_cross_before: autoDraw = False
+58.4318 	EXP 	image: ori = 0.0
+58.4318 	EXP 	image: image = 'stimuli/context_images/desert.png'
+58.4318 	EXP 	image: autoDraw = True
+60.3758 	EXP 	New trial (rep=0, index=21): <Trial 21 (21 in rep 0) data={'loc_trial': 22, 'reg_trial': 21, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.476, 'catch_onset': None, 'catch_trigger': None, 'thisN': 21, 'thisTrialN': 21, 'thisRepN': 0}>
+60.3916 	EXP 	image: autoDraw = False
+60.3916 	EXP 	fix_cross_before: foreColor = 'white'
+60.3916 	EXP 	fix_cross_before: autoDraw = True
+60.9298 	INFO 	Keyboard events cleared
+60.9296 	EXP 	fix_cross_before: autoDraw = False
+60.9296 	EXP 	fix_cross_before: autoDraw = False
+60.9296 	EXP 	image: ori = 0.0
+60.9296 	EXP 	image: image = 'stimuli/context_images/sea.png'
+60.9296 	EXP 	image: autoDraw = True
+62.8749 	EXP 	New trial (rep=0, index=22): <Trial 22 (22 in rep 0) data={'loc_trial': 23, 'reg_trial': 22, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.376, 'catch_onset': None, 'catch_trigger': None, 'thisN': 22, 'thisTrialN': 22, 'thisRepN': 0}>
+62.8902 	EXP 	image: autoDraw = False
+62.8902 	EXP 	fix_cross_before: foreColor = 'white'
+62.8902 	EXP 	fix_cross_before: autoDraw = True
+63.3364 	INFO 	Keyboard events cleared
+63.3362 	EXP 	fix_cross_before: autoDraw = False
+63.3362 	EXP 	fix_cross_before: autoDraw = False
+63.3362 	EXP 	image: ori = 0.0
+63.3362 	EXP 	image: image = 'stimuli/context_images/forest.png'
+63.3362 	EXP 	image: autoDraw = True
+65.2737 	EXP 	New trial (rep=0, index=23): <Trial 23 (23 in rep 0) data={'loc_trial': 24, 'reg_trial': None, 'is_catch': 1, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.287, 'catch_onset': 0.927, 'catch_trigger': 35, 'thisN': 23, 'thisTrialN': 23, 'thisRepN': 0}>
+65.2884 	EXP 	image: autoDraw = False
+65.2884 	EXP 	fix_cross_before: foreColor = 'white'
+65.2884 	EXP 	fix_cross_before: autoDraw = True
+65.6465 	INFO 	Keyboard events cleared
+65.6463 	EXP 	fix_cross_before: autoDraw = False
+65.6463 	EXP 	fix_cross_before: autoDraw = False
+65.6463 	EXP 	image: ori = 180.0
+65.6463 	EXP 	image: image = 'stimuli/context_images/snow.png'
+65.6463 	EXP 	image: autoDraw = True
+67.5831 	EXP 	New trial (rep=0, index=24): <Trial 24 (24 in rep 0) data={'loc_trial': 25, 'reg_trial': 23, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.318, 'catch_onset': None, 'catch_trigger': None, 'thisN': 24, 'thisTrialN': 24, 'thisRepN': 0}>
+67.5986 	EXP 	image: autoDraw = False
+67.5986 	EXP 	fix_cross_before: foreColor = 'white'
+67.5986 	EXP 	fix_cross_before: autoDraw = True
+67.9581 	INFO 	Keyboard events cleared
+67.9580 	EXP 	fix_cross_before: autoDraw = False
+67.9580 	EXP 	fix_cross_before: autoDraw = False
+67.9580 	EXP 	image: ori = 0.0
+67.9580 	EXP 	image: image = 'stimuli/context_images/sea.png'
+67.9580 	EXP 	image: autoDraw = True
+69.9154 	EXP 	New trial (rep=0, index=25): <Trial 25 (25 in rep 0) data={'loc_trial': 26, 'reg_trial': 24, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.447, 'catch_onset': None, 'catch_trigger': None, 'thisN': 25, 'thisTrialN': 25, 'thisRepN': 0}>
+69.9313 	EXP 	image: autoDraw = False
+69.9313 	EXP 	fix_cross_before: foreColor = 'white'
+69.9313 	EXP 	fix_cross_before: autoDraw = True
+70.4340 	INFO 	Keyboard events cleared
+70.4338 	EXP 	fix_cross_before: autoDraw = False
+70.4338 	EXP 	fix_cross_before: autoDraw = False
+70.4338 	EXP 	image: ori = 0.0
+70.4338 	EXP 	image: image = 'stimuli/context_images/forest.png'
+70.4338 	EXP 	image: autoDraw = True
+72.3725 	EXP 	New trial (rep=0, index=26): <Trial 26 (26 in rep 0) data={'loc_trial': 27, 'reg_trial': 25, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.524, 'catch_onset': None, 'catch_trigger': None, 'thisN': 26, 'thisTrialN': 26, 'thisRepN': 0}>
+72.3874 	EXP 	image: autoDraw = False
+72.3874 	EXP 	fix_cross_before: foreColor = 'white'
+72.3874 	EXP 	fix_cross_before: autoDraw = True
+72.9832 	INFO 	Keyboard events cleared
+72.9830 	EXP 	fix_cross_before: autoDraw = False
+72.9830 	EXP 	fix_cross_before: autoDraw = False
+72.9830 	EXP 	image: ori = 0.0
+72.9830 	EXP 	image: image = 'stimuli/context_images/snow.png'
+72.9830 	EXP 	image: autoDraw = True
+74.9048 	EXP 	New trial (rep=0, index=27): <Trial 27 (27 in rep 0) data={'loc_trial': 28, 'reg_trial': 26, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.74, 'catch_onset': None, 'catch_trigger': None, 'thisN': 27, 'thisTrialN': 27, 'thisRepN': 0}>
+74.9208 	EXP 	image: autoDraw = False
+74.9208 	EXP 	fix_cross_before: foreColor = 'white'
+74.9208 	EXP 	fix_cross_before: autoDraw = True
+75.7304 	INFO 	Keyboard events cleared
+75.7302 	EXP 	fix_cross_before: autoDraw = False
+75.7302 	EXP 	fix_cross_before: autoDraw = False
+75.7302 	EXP 	image: ori = 0.0
+75.7302 	EXP 	image: image = 'stimuli/context_images/desert.png'
+75.7302 	EXP 	image: autoDraw = True
+77.6546 	EXP 	New trial (rep=0, index=28): <Trial 28 (28 in rep 0) data={'loc_trial': 29, 'reg_trial': 27, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.624, 'catch_onset': None, 'catch_trigger': None, 'thisN': 28, 'thisTrialN': 28, 'thisRepN': 0}>
+77.6674 	EXP 	image: autoDraw = False
+77.6674 	EXP 	fix_cross_before: foreColor = 'white'
+77.6674 	EXP 	fix_cross_before: autoDraw = True
+78.3583 	INFO 	Keyboard events cleared
+78.3581 	EXP 	fix_cross_before: autoDraw = False
+78.3581 	EXP 	fix_cross_before: autoDraw = False
+78.3581 	EXP 	image: ori = 0.0
+78.3581 	EXP 	image: image = 'stimuli/context_images/forest.png'
+78.3581 	EXP 	image: autoDraw = True
+80.2967 	EXP 	New trial (rep=0, index=29): <Trial 29 (29 in rep 0) data={'loc_trial': 30, 'reg_trial': 28, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.534, 'catch_onset': None, 'catch_trigger': None, 'thisN': 29, 'thisTrialN': 29, 'thisRepN': 0}>
+80.3117 	EXP 	image: autoDraw = False
+80.3117 	EXP 	fix_cross_before: foreColor = 'white'
+80.3117 	EXP 	fix_cross_before: autoDraw = True
+80.8918 	INFO 	Keyboard events cleared
+80.8916 	EXP 	fix_cross_before: autoDraw = False
+80.8916 	EXP 	fix_cross_before: autoDraw = False
+80.8916 	EXP 	image: ori = 0.0
+80.8916 	EXP 	image: image = 'stimuli/context_images/desert.png'
+80.8916 	EXP 	image: autoDraw = True
+82.8443 	EXP 	New trial (rep=0, index=30): <Trial 30 (30 in rep 0) data={'loc_trial': 31, 'reg_trial': 29, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.724, 'catch_onset': None, 'catch_trigger': None, 'thisN': 30, 'thisTrialN': 30, 'thisRepN': 0}>
+82.8601 	EXP 	image: autoDraw = False
+82.8601 	EXP 	fix_cross_before: foreColor = 'white'
+82.8601 	EXP 	fix_cross_before: autoDraw = True
+83.6386 	INFO 	Keyboard events cleared
+83.6384 	EXP 	fix_cross_before: autoDraw = False
+83.6384 	EXP 	fix_cross_before: autoDraw = False
+83.6384 	EXP 	image: ori = 0.0
+83.6384 	EXP 	image: image = 'stimuli/context_images/snow.png'
+83.6384 	EXP 	image: autoDraw = True
+85.5938 	EXP 	New trial (rep=0, index=31): <Trial 31 (31 in rep 0) data={'loc_trial': 32, 'reg_trial': 30, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.435, 'catch_onset': None, 'catch_trigger': None, 'thisN': 31, 'thisTrialN': 31, 'thisRepN': 0}>
+85.6100 	EXP 	image: autoDraw = False
+85.6100 	EXP 	fix_cross_before: foreColor = 'white'
+85.6100 	EXP 	fix_cross_before: autoDraw = True
+86.0906 	INFO 	Keyboard events cleared
+86.0903 	EXP 	fix_cross_before: autoDraw = False
+86.0903 	EXP 	fix_cross_before: autoDraw = False
+86.0903 	EXP 	image: ori = 0.0
+86.0903 	EXP 	image: image = 'stimuli/context_images/sea.png'
+86.0903 	EXP 	image: autoDraw = True
+88.0332 	EXP 	New trial (rep=0, index=32): <Trial 32 (32 in rep 0) data={'loc_trial': 33, 'reg_trial': 31, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.486, 'catch_onset': None, 'catch_trigger': None, 'thisN': 32, 'thisTrialN': 32, 'thisRepN': 0}>
+88.0498 	EXP 	image: autoDraw = False
+88.0498 	EXP 	fix_cross_before: foreColor = 'white'
+88.0498 	EXP 	fix_cross_before: autoDraw = True
+88.6017 	INFO 	Keyboard events cleared
+88.6015 	EXP 	fix_cross_before: autoDraw = False
+88.6015 	EXP 	fix_cross_before: autoDraw = False
+88.6015 	EXP 	image: ori = 0.0
+88.6015 	EXP 	image: image = 'stimuli/context_images/forest.png'
+88.6015 	EXP 	image: autoDraw = True
+90.5424 	EXP 	New trial (rep=0, index=33): <Trial 33 (33 in rep 0) data={'loc_trial': 34, 'reg_trial': 32, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.453, 'catch_onset': None, 'catch_trigger': None, 'thisN': 33, 'thisTrialN': 33, 'thisRepN': 0}>
+90.5582 	EXP 	image: autoDraw = False
+90.5582 	EXP 	fix_cross_before: foreColor = 'white'
+90.5582 	EXP 	fix_cross_before: autoDraw = True
+91.0753 	INFO 	Keyboard events cleared
+91.0752 	EXP 	fix_cross_before: autoDraw = False
+91.0752 	EXP 	fix_cross_before: autoDraw = False
+91.0752 	EXP 	image: ori = 0.0
+91.0752 	EXP 	image: image = 'stimuli/context_images/desert.png'
+91.0752 	EXP 	image: autoDraw = True
+93.0115 	EXP 	New trial (rep=0, index=34): <Trial 34 (34 in rep 0) data={'loc_trial': 35, 'reg_trial': 33, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.689, 'catch_onset': None, 'catch_trigger': None, 'thisN': 34, 'thisTrialN': 34, 'thisRepN': 0}>
+93.0277 	EXP 	image: autoDraw = False
+93.0277 	EXP 	fix_cross_before: foreColor = 'white'
+93.0277 	EXP 	fix_cross_before: autoDraw = True
+93.7792 	INFO 	Keyboard events cleared
+93.7791 	EXP 	fix_cross_before: autoDraw = False
+93.7791 	EXP 	fix_cross_before: autoDraw = False
+93.7791 	EXP 	image: ori = 0.0
+93.7791 	EXP 	image: image = 'stimuli/context_images/snow.png'
+93.7791 	EXP 	image: autoDraw = True
+95.7099 	EXP 	New trial (rep=0, index=35): <Trial 35 (35 in rep 0) data={'loc_trial': 36, 'reg_trial': 34, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.6, 'catch_onset': None, 'catch_trigger': None, 'thisN': 35, 'thisTrialN': 35, 'thisRepN': 0}>
+95.7312 	EXP 	image: autoDraw = False
+95.7312 	EXP 	fix_cross_before: foreColor = 'white'
+95.7312 	EXP 	fix_cross_before: autoDraw = True
+96.3903 	INFO 	Keyboard events cleared
+96.3901 	EXP 	fix_cross_before: autoDraw = False
+96.3901 	EXP 	fix_cross_before: autoDraw = False
+96.3901 	EXP 	image: ori = 0.0
+96.3901 	EXP 	image: image = 'stimuli/context_images/forest.png'
+96.3901 	EXP 	image: autoDraw = True
+98.3317 	EXP 	New trial (rep=0, index=36): <Trial 36 (36 in rep 0) data={'loc_trial': 37, 'reg_trial': None, 'is_catch': 1, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.417, 'catch_onset': 1.011, 'catch_trigger': 35, 'thisN': 36, 'thisTrialN': 36, 'thisRepN': 0}>
+98.3474 	EXP 	image: autoDraw = False
+98.3474 	EXP 	fix_cross_before: foreColor = 'white'
+98.3474 	EXP 	fix_cross_before: autoDraw = True
+98.8309 	INFO 	Keyboard events cleared
+98.8307 	EXP 	fix_cross_before: autoDraw = False
+98.8307 	EXP 	fix_cross_before: autoDraw = False
+98.8307 	EXP 	image: ori = 180.0
+98.8307 	EXP 	image: image = 'stimuli/context_images/desert.png'
+98.8307 	EXP 	image: autoDraw = True
+100.7721 	EXP 	New trial (rep=0, index=37): <Trial 37 (37 in rep 0) data={'loc_trial': 38, 'reg_trial': 35, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.628, 'catch_onset': None, 'catch_trigger': None, 'thisN': 37, 'thisTrialN': 37, 'thisRepN': 0}>
+100.7876 	EXP 	image: autoDraw = False
+100.7876 	EXP 	fix_cross_before: foreColor = 'white'
+100.7876 	EXP 	fix_cross_before: autoDraw = True
+101.4745 	INFO 	Keyboard events cleared
+101.4744 	EXP 	fix_cross_before: autoDraw = False
+101.4744 	EXP 	fix_cross_before: autoDraw = False
+101.4744 	EXP 	image: ori = 0.0
+101.4744 	EXP 	image: image = 'stimuli/context_images/snow.png'
+101.4744 	EXP 	image: autoDraw = True
+103.4071 	EXP 	New trial (rep=0, index=38): <Trial 38 (38 in rep 0) data={'loc_trial': 39, 'reg_trial': 36, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.32, 'catch_onset': None, 'catch_trigger': None, 'thisN': 38, 'thisTrialN': 38, 'thisRepN': 0}>
+103.4208 	EXP 	image: autoDraw = False
+103.4208 	EXP 	fix_cross_before: foreColor = 'white'
+103.4208 	EXP 	fix_cross_before: autoDraw = True
+103.7976 	INFO 	Keyboard events cleared
+103.7975 	EXP 	fix_cross_before: autoDraw = False
+103.7975 	EXP 	fix_cross_before: autoDraw = False
+103.7975 	EXP 	image: ori = 0.0
+103.7975 	EXP 	image: image = 'stimuli/context_images/desert.png'
+103.7975 	EXP 	image: autoDraw = True
+105.7481 	EXP 	New trial (rep=0, index=39): <Trial 39 (39 in rep 0) data={'loc_trial': 40, 'reg_trial': 37, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.713, 'catch_onset': None, 'catch_trigger': None, 'thisN': 39, 'thisTrialN': 39, 'thisRepN': 0}>
+105.7553 	EXP 	image: autoDraw = False
+105.7553 	EXP 	fix_cross_before: foreColor = 'white'
+105.7553 	EXP 	fix_cross_before: autoDraw = True
+106.5238 	INFO 	Keyboard events cleared
+106.5235 	EXP 	fix_cross_before: autoDraw = False
+106.5235 	EXP 	fix_cross_before: autoDraw = False
+106.5235 	EXP 	image: ori = 0.0
+106.5235 	EXP 	image: image = 'stimuli/context_images/sea.png'
+106.5235 	EXP 	image: autoDraw = True
+108.4724 	EXP 	New trial (rep=0, index=40): <Trial 40 (40 in rep 0) data={'loc_trial': 41, 'reg_trial': 38, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.4, 'catch_onset': None, 'catch_trigger': None, 'thisN': 40, 'thisTrialN': 40, 'thisRepN': 0}>
+108.4883 	EXP 	image: autoDraw = False
+108.4883 	EXP 	fix_cross_before: foreColor = 'white'
+108.4883 	EXP 	fix_cross_before: autoDraw = True
+108.9509 	INFO 	Keyboard events cleared
+108.9507 	EXP 	fix_cross_before: autoDraw = False
+108.9507 	EXP 	fix_cross_before: autoDraw = False
+108.9507 	EXP 	image: ori = 0.0
+108.9507 	EXP 	image: image = 'stimuli/context_images/snow.png'
+108.9507 	EXP 	image: autoDraw = True
+110.8862 	EXP 	New trial (rep=0, index=41): <Trial 41 (41 in rep 0) data={'loc_trial': 42, 'reg_trial': 39, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.466, 'catch_onset': None, 'catch_trigger': None, 'thisN': 41, 'thisTrialN': 41, 'thisRepN': 0}>
+110.9022 	EXP 	image: autoDraw = False
+110.9022 	EXP 	fix_cross_before: foreColor = 'white'
+110.9022 	EXP 	fix_cross_before: autoDraw = True
+111.4192 	INFO 	Keyboard events cleared
+111.4191 	EXP 	fix_cross_before: autoDraw = False
+111.4191 	EXP 	fix_cross_before: autoDraw = False
+111.4191 	EXP 	image: ori = 0.0
+111.4191 	EXP 	image: image = 'stimuli/context_images/sea.png'
+111.4191 	EXP 	image: autoDraw = True
+113.3589 	EXP 	New trial (rep=0, index=42): <Trial 42 (42 in rep 0) data={'loc_trial': 43, 'reg_trial': 40, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.492, 'catch_onset': None, 'catch_trigger': None, 'thisN': 42, 'thisTrialN': 42, 'thisRepN': 0}>
+113.3743 	EXP 	image: autoDraw = False
+113.3743 	EXP 	fix_cross_before: foreColor = 'white'
+113.3743 	EXP 	fix_cross_before: autoDraw = True
+113.9430 	INFO 	Keyboard events cleared
+113.9427 	EXP 	fix_cross_before: autoDraw = False
+113.9427 	EXP 	fix_cross_before: autoDraw = False
+113.9427 	EXP 	image: ori = 0.0
+113.9427 	EXP 	image: image = 'stimuli/context_images/desert.png'
+113.9427 	EXP 	image: autoDraw = True
+115.8721 	EXP 	New trial (rep=0, index=43): <Trial 43 (43 in rep 0) data={'loc_trial': 44, 'reg_trial': 41, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.387, 'catch_onset': None, 'catch_trigger': None, 'thisN': 43, 'thisTrialN': 43, 'thisRepN': 0}>
+115.8890 	EXP 	image: autoDraw = False
+115.8890 	EXP 	fix_cross_before: foreColor = 'white'
+115.8890 	EXP 	fix_cross_before: autoDraw = True
+116.3705 	INFO 	Keyboard events cleared
+116.3702 	EXP 	fix_cross_before: autoDraw = False
+116.3702 	EXP 	fix_cross_before: autoDraw = False
+116.3702 	EXP 	image: ori = 0.0
+116.3702 	EXP 	image: image = 'stimuli/context_images/snow.png'
+116.3702 	EXP 	image: autoDraw = True
+118.2893 	EXP 	New trial (rep=0, index=44): <Trial 44 (44 in rep 0) data={'loc_trial': 45, 'reg_trial': 42, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.559, 'catch_onset': None, 'catch_trigger': None, 'thisN': 44, 'thisTrialN': 44, 'thisRepN': 0}>
+118.3072 	EXP 	image: autoDraw = False
+118.3072 	EXP 	fix_cross_before: foreColor = 'white'
+118.3072 	EXP 	fix_cross_before: autoDraw = True
+118.9526 	INFO 	Keyboard events cleared
+118.9523 	EXP 	fix_cross_before: autoDraw = False
+118.9523 	EXP 	fix_cross_before: autoDraw = False
+118.9523 	EXP 	image: ori = 0.0
+118.9523 	EXP 	image: image = 'stimuli/context_images/forest.png'
+118.9523 	EXP 	image: autoDraw = True
+120.8740 	EXP 	New trial (rep=0, index=45): <Trial 45 (45 in rep 0) data={'loc_trial': 46, 'reg_trial': 43, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.701, 'catch_onset': None, 'catch_trigger': None, 'thisN': 45, 'thisTrialN': 45, 'thisRepN': 0}>
+120.8865 	EXP 	image: autoDraw = False
+120.8865 	EXP 	fix_cross_before: foreColor = 'white'
+120.8865 	EXP 	fix_cross_before: autoDraw = True
+121.6596 	INFO 	Keyboard events cleared
+121.6594 	EXP 	fix_cross_before: autoDraw = False
+121.6594 	EXP 	fix_cross_before: autoDraw = False
+121.6594 	EXP 	image: ori = 0.0
+121.6594 	EXP 	image: image = 'stimuli/context_images/sea.png'
+121.6594 	EXP 	image: autoDraw = True
+123.6013 	EXP 	New trial (rep=0, index=46): <Trial 46 (46 in rep 0) data={'loc_trial': 47, 'reg_trial': 44, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.644, 'catch_onset': None, 'catch_trigger': None, 'thisN': 46, 'thisTrialN': 46, 'thisRepN': 0}>
+123.6900 	EXP 	image: autoDraw = False
+123.6900 	EXP 	fix_cross_before: foreColor = 'white'
+123.6900 	EXP 	fix_cross_before: autoDraw = True
+124.4086 	INFO 	Keyboard events cleared
+124.4084 	EXP 	fix_cross_before: autoDraw = False
+124.4084 	EXP 	fix_cross_before: autoDraw = False
+124.4084 	EXP 	image: ori = 0.0
+124.4084 	EXP 	image: image = 'stimuli/context_images/desert.png'
+124.4084 	EXP 	image: autoDraw = True
+124.4143 	DATA 	Mouse: Left button down, pos=(641,375)
+124.5375 	DATA 	Mouse:  Left button up, pos=(641,375)
+126.3383 	EXP 	New trial (rep=0, index=47): <Trial 47 (47 in rep 0) data={'loc_trial': 48, 'reg_trial': 45, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.456, 'catch_onset': None, 'catch_trigger': None, 'thisN': 47, 'thisTrialN': 47, 'thisRepN': 0}>
+126.3539 	EXP 	image: autoDraw = False
+126.3539 	EXP 	fix_cross_before: foreColor = 'white'
+126.3539 	EXP 	fix_cross_before: autoDraw = True
+126.8764 	INFO 	Keyboard events cleared
+126.8762 	EXP 	fix_cross_before: autoDraw = False
+126.8762 	EXP 	fix_cross_before: autoDraw = False
+126.8762 	EXP 	image: ori = 0.0
+126.8762 	EXP 	image: image = 'stimuli/context_images/snow.png'
+126.8762 	EXP 	image: autoDraw = True
+128.8139 	EXP 	New trial (rep=0, index=48): <Trial 48 (48 in rep 0) data={'loc_trial': 49, 'reg_trial': 46, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.574, 'catch_onset': None, 'catch_trigger': None, 'thisN': 48, 'thisTrialN': 48, 'thisRepN': 0}>
+128.8297 	EXP 	image: autoDraw = False
+128.8297 	EXP 	fix_cross_before: foreColor = 'white'
+128.8297 	EXP 	fix_cross_before: autoDraw = True
+129.4690 	INFO 	Keyboard events cleared
+129.4688 	EXP 	fix_cross_before: autoDraw = False
+129.4688 	EXP 	fix_cross_before: autoDraw = False
+129.4688 	EXP 	image: ori = 0.0
+129.4688 	EXP 	image: image = 'stimuli/context_images/sea.png'
+129.4688 	EXP 	image: autoDraw = True
+131.4035 	EXP 	New trial (rep=0, index=49): <Trial 49 (49 in rep 0) data={'loc_trial': 50, 'reg_trial': None, 'is_catch': 1, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.706, 'catch_onset': 0.706, 'catch_trigger': 35, 'thisN': 49, 'thisTrialN': 49, 'thisRepN': 0}>
+131.4192 	EXP 	image: autoDraw = False
+131.4192 	EXP 	fix_cross_before: foreColor = 'white'
+131.4192 	EXP 	fix_cross_before: autoDraw = True
+132.1740 	INFO 	Keyboard events cleared
+132.1738 	EXP 	fix_cross_before: autoDraw = False
+132.1738 	EXP 	fix_cross_before: autoDraw = False
+132.1738 	EXP 	image: ori = 180.0
+132.1738 	EXP 	image: image = 'stimuli/context_images/forest.png'
+132.1738 	EXP 	image: autoDraw = True
+134.1156 	EXP 	New trial (rep=0, index=50): <Trial 50 (50 in rep 0) data={'loc_trial': 51, 'reg_trial': 47, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.565, 'catch_onset': None, 'catch_trigger': None, 'thisN': 50, 'thisTrialN': 50, 'thisRepN': 0}>
+134.1348 	EXP 	image: autoDraw = False
+134.1348 	EXP 	fix_cross_before: foreColor = 'white'
+134.1348 	EXP 	fix_cross_before: autoDraw = True
+134.7550 	INFO 	Keyboard events cleared
+134.7549 	EXP 	fix_cross_before: autoDraw = False
+134.7549 	EXP 	fix_cross_before: autoDraw = False
+134.7549 	EXP 	image: ori = 0.0
+134.7549 	EXP 	image: image = 'stimuli/context_images/snow.png'
+134.7549 	EXP 	image: autoDraw = True
+136.6980 	EXP 	New trial (rep=0, index=51): <Trial 51 (51 in rep 0) data={'loc_trial': 52, 'reg_trial': 48, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.308, 'catch_onset': None, 'catch_trigger': None, 'thisN': 51, 'thisTrialN': 51, 'thisRepN': 0}>
+136.7165 	EXP 	image: autoDraw = False
+136.7165 	EXP 	fix_cross_before: foreColor = 'white'
+136.7165 	EXP 	fix_cross_before: autoDraw = True
+137.0920 	INFO 	Keyboard events cleared
+137.0919 	EXP 	fix_cross_before: autoDraw = False
+137.0919 	EXP 	fix_cross_before: autoDraw = False
+137.0919 	EXP 	image: ori = 0.0
+137.0919 	EXP 	image: image = 'stimuli/context_images/forest.png'
+137.0919 	EXP 	image: autoDraw = True
+137.2907 	DATA 	Mouse: Left button down, pos=(760,125)
+137.4342 	DATA 	Mouse:  Left button up, pos=(760,125)
+139.0185 	EXP 	New trial (rep=0, index=52): <Trial 52 (52 in rep 0) data={'loc_trial': 53, 'reg_trial': 49, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.613, 'catch_onset': None, 'catch_trigger': None, 'thisN': 52, 'thisTrialN': 52, 'thisRepN': 0}>
+139.0339 	EXP 	image: autoDraw = False
+139.0339 	EXP 	fix_cross_before: foreColor = 'white'
+139.0339 	EXP 	fix_cross_before: autoDraw = True
+139.7032 	INFO 	Keyboard events cleared
+139.7030 	EXP 	fix_cross_before: autoDraw = False
+139.7030 	EXP 	fix_cross_before: autoDraw = False
+139.7030 	EXP 	image: ori = 0.0
+139.7030 	EXP 	image: image = 'stimuli/context_images/sea.png'
+139.7030 	EXP 	image: autoDraw = True
+141.6318 	EXP 	New trial (rep=0, index=53): <Trial 53 (53 in rep 0) data={'loc_trial': 54, 'reg_trial': 50, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.574, 'catch_onset': None, 'catch_trigger': None, 'thisN': 53, 'thisTrialN': 53, 'thisRepN': 0}>
+141.6484 	EXP 	image: autoDraw = False
+141.6484 	EXP 	fix_cross_before: foreColor = 'white'
+141.6484 	EXP 	fix_cross_before: autoDraw = True
+142.2910 	INFO 	Keyboard events cleared
+142.2908 	EXP 	fix_cross_before: autoDraw = False
+142.2908 	EXP 	fix_cross_before: autoDraw = False
+142.2908 	EXP 	image: ori = 0.0
+142.2908 	EXP 	image: image = 'stimuli/context_images/forest.png'
+142.2908 	EXP 	image: autoDraw = True
+144.2165 	EXP 	New trial (rep=0, index=54): <Trial 54 (54 in rep 0) data={'loc_trial': 55, 'reg_trial': 51, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.53, 'catch_onset': None, 'catch_trigger': None, 'thisN': 54, 'thisTrialN': 54, 'thisRepN': 0}>
+144.2291 	EXP 	image: autoDraw = False
+144.2291 	EXP 	fix_cross_before: foreColor = 'white'
+144.2291 	EXP 	fix_cross_before: autoDraw = True
+144.8177 	INFO 	Keyboard events cleared
+144.8175 	EXP 	fix_cross_before: autoDraw = False
+144.8175 	EXP 	fix_cross_before: autoDraw = False
+144.8175 	EXP 	image: ori = 0.0
+144.8175 	EXP 	image: image = 'stimuli/context_images/desert.png'
+144.8175 	EXP 	image: autoDraw = True
+146.7610 	EXP 	New trial (rep=0, index=55): <Trial 55 (55 in rep 0) data={'loc_trial': 56, 'reg_trial': 52, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.514, 'catch_onset': None, 'catch_trigger': None, 'thisN': 55, 'thisTrialN': 55, 'thisRepN': 0}>
+146.7817 	EXP 	image: autoDraw = False
+146.7817 	EXP 	fix_cross_before: foreColor = 'white'
+146.7817 	EXP 	fix_cross_before: autoDraw = True
+147.3526 	INFO 	Keyboard events cleared
+147.3524 	EXP 	fix_cross_before: autoDraw = False
+147.3524 	EXP 	fix_cross_before: autoDraw = False
+147.3524 	EXP 	image: ori = 0.0
+147.3524 	EXP 	image: image = 'stimuli/context_images/forest.png'
+147.3524 	EXP 	image: autoDraw = True
+149.2821 	EXP 	New trial (rep=0, index=56): <Trial 56 (56 in rep 0) data={'loc_trial': 57, 'reg_trial': 53, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.335, 'catch_onset': None, 'catch_trigger': None, 'thisN': 56, 'thisTrialN': 56, 'thisRepN': 0}>
+149.2952 	EXP 	image: autoDraw = False
+149.2952 	EXP 	fix_cross_before: foreColor = 'white'
+149.2952 	EXP 	fix_cross_before: autoDraw = True
+149.6862 	INFO 	Keyboard events cleared
+149.6860 	EXP 	fix_cross_before: autoDraw = False
+149.6860 	EXP 	fix_cross_before: autoDraw = False
+149.6860 	EXP 	image: ori = 0.0
+149.6860 	EXP 	image: image = 'stimuli/context_images/snow.png'
+149.6860 	EXP 	image: autoDraw = True
+151.6144 	EXP 	New trial (rep=0, index=57): <Trial 57 (57 in rep 0) data={'loc_trial': 58, 'reg_trial': 54, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.711, 'catch_onset': None, 'catch_trigger': None, 'thisN': 57, 'thisTrialN': 57, 'thisRepN': 0}>
+151.6273 	EXP 	image: autoDraw = False
+151.6273 	EXP 	fix_cross_before: foreColor = 'white'
+151.6273 	EXP 	fix_cross_before: autoDraw = True
+152.4040 	INFO 	Keyboard events cleared
+152.4038 	EXP 	fix_cross_before: autoDraw = False
+152.4038 	EXP 	fix_cross_before: autoDraw = False
+152.4038 	EXP 	image: ori = 0.0
+152.4038 	EXP 	image: image = 'stimuli/context_images/desert.png'
+152.4038 	EXP 	image: autoDraw = True
+154.3305 	EXP 	New trial (rep=0, index=58): <Trial 58 (58 in rep 0) data={'loc_trial': 59, 'reg_trial': 55, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.254, 'catch_onset': None, 'catch_trigger': None, 'thisN': 58, 'thisTrialN': 58, 'thisRepN': 0}>
+154.3401 	EXP 	image: autoDraw = False
+154.3401 	EXP 	fix_cross_before: foreColor = 'white'
+154.3401 	EXP 	fix_cross_before: autoDraw = True
+154.6603 	INFO 	Keyboard events cleared
+154.6600 	EXP 	fix_cross_before: autoDraw = False
+154.6600 	EXP 	fix_cross_before: autoDraw = False
+154.6600 	EXP 	image: ori = 0.0
+154.6600 	EXP 	image: image = 'stimuli/context_images/snow.png'
+154.6600 	EXP 	image: autoDraw = True
+156.5960 	EXP 	New trial (rep=0, index=59): <Trial 59 (59 in rep 0) data={'loc_trial': 60, 'reg_trial': 56, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.591, 'catch_onset': None, 'catch_trigger': None, 'thisN': 59, 'thisTrialN': 59, 'thisRepN': 0}>
+156.6101 	EXP 	image: autoDraw = False
+156.6101 	EXP 	fix_cross_before: foreColor = 'white'
+156.6101 	EXP 	fix_cross_before: autoDraw = True
+157.2702 	INFO 	Keyboard events cleared
+157.2699 	EXP 	fix_cross_before: autoDraw = False
+157.2699 	EXP 	fix_cross_before: autoDraw = False
+157.2699 	EXP 	image: ori = 0.0
+157.2699 	EXP 	image: image = 'stimuli/context_images/forest.png'
+157.2699 	EXP 	image: autoDraw = True
+159.2120 	EXP 	New trial (rep=0, index=60): <Trial 60 (60 in rep 0) data={'loc_trial': 61, 'reg_trial': None, 'is_catch': 1, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.436, 'catch_onset': 0.62, 'catch_trigger': 35, 'thisN': 60, 'thisTrialN': 60, 'thisRepN': 0}>
+159.2259 	EXP 	image: autoDraw = False
+159.2259 	EXP 	fix_cross_before: foreColor = 'white'
+159.2259 	EXP 	fix_cross_before: autoDraw = True
+159.7278 	INFO 	Keyboard events cleared
+159.7276 	EXP 	fix_cross_before: autoDraw = False
+159.7276 	EXP 	fix_cross_before: autoDraw = False
+159.7276 	EXP 	image: ori = 180.0
+159.7276 	EXP 	image: image = 'stimuli/context_images/sea.png'
+159.7276 	EXP 	image: autoDraw = True
+161.6779 	EXP 	New trial (rep=0, index=61): <Trial 61 (61 in rep 0) data={'loc_trial': 62, 'reg_trial': 57, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.741, 'catch_onset': None, 'catch_trigger': None, 'thisN': 61, 'thisTrialN': 61, 'thisRepN': 0}>
+161.6899 	EXP 	image: autoDraw = False
+161.6899 	EXP 	fix_cross_before: foreColor = 'white'
+161.6899 	EXP 	fix_cross_before: autoDraw = True
+162.4883 	INFO 	Keyboard events cleared
+162.4881 	EXP 	fix_cross_before: autoDraw = False
+162.4881 	EXP 	fix_cross_before: autoDraw = False
+162.4881 	EXP 	image: ori = 0.0
+162.4881 	EXP 	image: image = 'stimuli/context_images/desert.png'
+162.4881 	EXP 	image: autoDraw = True
+164.4253 	EXP 	New trial (rep=0, index=62): <Trial 62 (62 in rep 0) data={'loc_trial': 63, 'reg_trial': 58, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.73, 'catch_onset': None, 'catch_trigger': None, 'thisN': 62, 'thisTrialN': 62, 'thisRepN': 0}>
+164.4419 	EXP 	image: autoDraw = False
+164.4419 	EXP 	fix_cross_before: foreColor = 'white'
+164.4419 	EXP 	fix_cross_before: autoDraw = True
+165.2243 	INFO 	Keyboard events cleared
+165.2240 	EXP 	fix_cross_before: autoDraw = False
+165.2240 	EXP 	fix_cross_before: autoDraw = False
+165.2240 	EXP 	image: ori = 0.0
+165.2240 	EXP 	image: image = 'stimuli/context_images/sea.png'
+165.2240 	EXP 	image: autoDraw = True
+167.1583 	EXP 	New trial (rep=0, index=63): <Trial 63 (63 in rep 0) data={'loc_trial': 64, 'reg_trial': 59, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.719, 'catch_onset': None, 'catch_trigger': None, 'thisN': 63, 'thisTrialN': 63, 'thisRepN': 0}>
+167.1743 	EXP 	image: autoDraw = False
+167.1743 	EXP 	fix_cross_before: foreColor = 'white'
+167.1743 	EXP 	fix_cross_before: autoDraw = True
+167.9595 	INFO 	Keyboard events cleared
+167.9594 	EXP 	fix_cross_before: autoDraw = False
+167.9594 	EXP 	fix_cross_before: autoDraw = False
+167.9594 	EXP 	image: ori = 0.0
+167.9594 	EXP 	image: image = 'stimuli/context_images/snow.png'
+167.9594 	EXP 	image: autoDraw = True
+169.8897 	EXP 	New trial (rep=0, index=64): <Trial 64 (64 in rep 0) data={'loc_trial': 65, 'reg_trial': 60, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.406, 'catch_onset': None, 'catch_trigger': None, 'thisN': 64, 'thisTrialN': 64, 'thisRepN': 0}>
+169.9076 	EXP 	image: autoDraw = False
+169.9076 	EXP 	fix_cross_before: foreColor = 'white'
+169.9076 	EXP 	fix_cross_before: autoDraw = True
+170.3758 	INFO 	Keyboard events cleared
+170.3756 	EXP 	fix_cross_before: autoDraw = False
+170.3756 	EXP 	fix_cross_before: autoDraw = False
+170.3756 	EXP 	image: ori = 0.0
+170.3756 	EXP 	image: image = 'stimuli/context_images/desert.png'
+170.3756 	EXP 	image: autoDraw = True
+172.3226 	EXP 	New trial (rep=0, index=65): <Trial 65 (65 in rep 0) data={'loc_trial': 66, 'reg_trial': 61, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.367, 'catch_onset': None, 'catch_trigger': None, 'thisN': 65, 'thisTrialN': 65, 'thisRepN': 0}>
+172.3398 	EXP 	image: autoDraw = False
+172.3398 	EXP 	fix_cross_before: foreColor = 'white'
+172.3398 	EXP 	fix_cross_before: autoDraw = True
+172.7632 	INFO 	Keyboard events cleared
+172.7630 	EXP 	fix_cross_before: autoDraw = False
+172.7630 	EXP 	fix_cross_before: autoDraw = False
+172.7630 	EXP 	image: ori = 0.0
+172.7630 	EXP 	image: image = 'stimuli/context_images/snow.png'
+172.7630 	EXP 	image: autoDraw = True
+174.7066 	EXP 	New trial (rep=0, index=66): <Trial 66 (66 in rep 0) data={'loc_trial': 67, 'reg_trial': 62, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.396, 'catch_onset': None, 'catch_trigger': None, 'thisN': 66, 'thisTrialN': 66, 'thisRepN': 0}>
+174.7212 	EXP 	image: autoDraw = False
+174.7212 	EXP 	fix_cross_before: foreColor = 'white'
+174.7212 	EXP 	fix_cross_before: autoDraw = True
+175.1764 	INFO 	Keyboard events cleared
+175.1761 	EXP 	fix_cross_before: autoDraw = False
+175.1761 	EXP 	fix_cross_before: autoDraw = False
+175.1761 	EXP 	image: ori = 0.0
+175.1761 	EXP 	image: image = 'stimuli/context_images/sea.png'
+175.1761 	EXP 	image: autoDraw = True
+177.1236 	EXP 	New trial (rep=0, index=67): <Trial 67 (67 in rep 0) data={'loc_trial': 68, 'reg_trial': 63, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.461, 'catch_onset': None, 'catch_trigger': None, 'thisN': 67, 'thisTrialN': 67, 'thisRepN': 0}>
+177.1389 	EXP 	image: autoDraw = False
+177.1389 	EXP 	fix_cross_before: foreColor = 'white'
+177.1389 	EXP 	fix_cross_before: autoDraw = True
+177.6682 	INFO 	Keyboard events cleared
+177.6680 	EXP 	fix_cross_before: autoDraw = False
+177.6680 	EXP 	fix_cross_before: autoDraw = False
+177.6680 	EXP 	image: ori = 0.0
+177.6680 	EXP 	image: image = 'stimuli/context_images/desert.png'
+177.6680 	EXP 	image: autoDraw = True
+179.6036 	EXP 	New trial (rep=0, index=68): <Trial 68 (68 in rep 0) data={'loc_trial': 69, 'reg_trial': 64, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.594, 'catch_onset': None, 'catch_trigger': None, 'thisN': 68, 'thisTrialN': 68, 'thisRepN': 0}>
+179.6200 	EXP 	image: autoDraw = False
+179.6200 	EXP 	fix_cross_before: foreColor = 'white'
+179.6200 	EXP 	fix_cross_before: autoDraw = True
+180.2886 	INFO 	Keyboard events cleared
+180.2884 	EXP 	fix_cross_before: autoDraw = False
+180.2884 	EXP 	fix_cross_before: autoDraw = False
+180.2884 	EXP 	image: ori = 0.0
+180.2884 	EXP 	image: image = 'stimuli/context_images/forest.png'
+180.2884 	EXP 	image: autoDraw = True
+182.2221 	EXP 	New trial (rep=0, index=69): <Trial 69 (69 in rep 0) data={'loc_trial': 70, 'reg_trial': 65, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/snow.png', 'image_seq_trigger': 4, 'context_name': 'snow', 'fix_cross_duration': 0.5, 'catch_onset': None, 'catch_trigger': None, 'thisN': 69, 'thisTrialN': 69, 'thisRepN': 0}>
+182.2362 	EXP 	image: autoDraw = False
+182.2362 	EXP 	fix_cross_before: foreColor = 'white'
+182.2362 	EXP 	fix_cross_before: autoDraw = True
+182.8150 	INFO 	Keyboard events cleared
+182.8148 	EXP 	fix_cross_before: autoDraw = False
+182.8148 	EXP 	fix_cross_before: autoDraw = False
+182.8148 	EXP 	image: ori = 0.0
+182.8148 	EXP 	image: image = 'stimuli/context_images/snow.png'
+182.8148 	EXP 	image: autoDraw = True
+184.7029 	EXP 	Device response: <KeyPress from None: t=184.69551089999732, value=r, duration=None>
+184.7036 	DATA 	Keypress: r
+184.7367 	EXP 	New trial (rep=0, index=70): <Trial 70 (70 in rep 0) data={'loc_trial': 71, 'reg_trial': 66, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.508, 'catch_onset': None, 'catch_trigger': None, 'thisN': 70, 'thisTrialN': 70, 'thisRepN': 0}>
+184.7521 	EXP 	image: autoDraw = False
+184.7521 	EXP 	fix_cross_before: foreColor = 'white'
+184.7521 	EXP 	fix_cross_before: autoDraw = True
+184.8028 	EXP 	Device response: <KeyPress from None: t=184.69551089999732, value=r, duration=0.09988449997035787>
+184.8706 	EXP 	Device response: <KeyPress from None: t=184.86282889998984, value=r, duration=None>
+184.8715 	DATA 	Keypress: r
+184.9672 	EXP 	Device response: <KeyPress from None: t=184.86282889998984, value=r, duration=0.09145720000378788>
+185.3353 	INFO 	Keyboard events cleared
+185.3351 	EXP 	fix_cross_before: autoDraw = False
+185.3351 	EXP 	fix_cross_before: autoDraw = False
+185.3351 	EXP 	image: ori = 0.0
+185.3351 	EXP 	image: image = 'stimuli/context_images/sea.png'
+185.3351 	EXP 	image: autoDraw = True
+187.2679 	EXP 	New trial (rep=0, index=71): <Trial 71 (71 in rep 0) data={'loc_trial': 72, 'reg_trial': 67, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.276, 'catch_onset': None, 'catch_trigger': None, 'thisN': 71, 'thisTrialN': 71, 'thisRepN': 0}>
+187.2857 	EXP 	image: autoDraw = False
+187.2857 	EXP 	fix_cross_before: foreColor = 'white'
+187.2857 	EXP 	fix_cross_before: autoDraw = True
+187.6317 	INFO 	Keyboard events cleared
+187.6315 	EXP 	fix_cross_before: autoDraw = False
+187.6315 	EXP 	fix_cross_before: autoDraw = False
+187.6315 	EXP 	image: ori = 0.0
+187.6315 	EXP 	image: image = 'stimuli/context_images/forest.png'
+187.6315 	EXP 	image: autoDraw = True
+187.6328 	DATA 	Keypress: r
+189.0187 	EXP 	Device response: <KeyPress from None: t=189.0080626999843, value=r, duration=None>
+189.0192 	DATA 	Keypress: r
+189.1673 	EXP 	Device response: <KeyPress from None: t=189.0080626999843, value=r, duration=0.15812440001172945>
+189.5669 	EXP 	New trial (rep=0, index=72): <Trial 72 (72 in rep 0) data={'loc_trial': 73, 'reg_trial': 68, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/sea.png', 'image_seq_trigger': 3, 'context_name': 'sea', 'fix_cross_duration': 0.409, 'catch_onset': None, 'catch_trigger': None, 'thisN': 72, 'thisTrialN': 72, 'thisRepN': 0}>
+189.5791 	EXP 	image: autoDraw = False
+189.5791 	EXP 	fix_cross_before: foreColor = 'red'
+189.5791 	EXP 	fix_cross_before: autoDraw = True
+189.8807 	EXP 	fix_cross_before: foreColor = 'white'
+191.0583 	INFO 	Keyboard events cleared
+191.0581 	EXP 	fix_cross_before: autoDraw = False
+191.0581 	EXP 	fix_cross_before: autoDraw = False
+191.0581 	EXP 	image: ori = 0.0
+191.0581 	EXP 	image: image = 'stimuli/context_images/sea.png'
+191.0581 	EXP 	image: autoDraw = True
+191.4336 	EXP 	Device response: <KeyPress from None: t=191.4243354999926, value=escape, duration=None>
+191.4341 	DATA 	Keypress: escape
+191.5472 	EXP 	Device response: <KeyPress from None: t=191.4243354999926, value=escape, duration=0.11769049998838454>
+191.5472 	EXP 	TSRlearn_context_image_presentation: status = STOPPED
+191.5675 	EXP 	image: autoDraw = False
+191.5676 	EXP 	TSRlearn_context_image_presentation: status = STOPPED
+191.6488 	INFO 	saved data to 'C:\\sync_folder\\TSRlearn-task\\psychopy_exp_files\\data\\0_TSRlearn_context_image_presentation_2026-12-14_13h21.29.178.csv'
+191.6509 	INFO 	saved data to C:\sync_folder\TSRlearn-task\psychopy_exp_files\data\0_TSRlearn_context_image_presentation_2026-12-14_13h21.29.178.psydat
+191.6515 	DATA 	Keypress: escape
+192.1530 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+192.2055 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+192.2055 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+192.2055 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.

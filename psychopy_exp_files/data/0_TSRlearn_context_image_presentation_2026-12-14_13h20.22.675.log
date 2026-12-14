@@ -1,0 +1,88 @@
+25.5366 	INFO 	Loaded monitor calibration from ['2025_07_24 17:26']
+25.5521 	WARNING 	User requested fullscreen with size [1536  864], but screen is actually [1920, 1080]. Using actual size
+25.8798 	INFO 	Using renderer 'AMD Radeon (TM) Graphics' for graphics
+25.8799 	INFO 	OpenGL version supported by driver is 4..
+25.9321 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000016CB71318E0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000016CB7131FD0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000016CB70854C0>, multiSample=False, name='window1', numSamples=2, pos=[0.0, 0.0], screen=0, size=array([1920, 1080]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+25.9322 	EXP 	window1: backgroundImage = ''
+25.9323 	EXP 	window1: backgroundFit = 'none'
+26.3890 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+26.3891 	EXP 	window1: recordFrameIntervals = False
+26.6844 	EXP 	window1: recordFrameIntervals = True
+26.8727 	EXP 	Screen (0) actual frame rate measured at 58.15Hz
+26.8727 	EXP 	window1: recordFrameIntervals = False
+27.3974 	INFO 	keyboard.Keyboard is using ptb backend.
+27.3976 	INFO 	keyboard.Keyboard is using ptb backend.
+27.3976 	INFO 	keyboard.Keyboard is using ptb backend.
+27.3977 	INFO 	keyboard.Keyboard is using ptb backend.
+27.3977 	EXP 	TSRlearn_context_image_presentation: status = STARTED
+27.7448 	EXP 	Created instruction_begin = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.03, italic=False, languageStyle='LTR', name='instruction_begin', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.7462 	EXP 	Created text_which_sequence = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='font_name', fontFiles=[], height=0.03, italic=False, languageStyle='LTR', name='text_which_sequence', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+27.7517 	EXP 	Created fix_cross_before = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='font_name', fontFiles=[], height=0.03, italic=False, languageStyle='LTR', name='fix_cross_before', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+27.7579 	EXP 	Created image = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, image='default.png', interpolate=True, mask=None, maskParams=None, name='image', opacity=1, ori=1.0, pos=array([0., 0.]), size=array([0.35, 0.35]), texRes=128.0, units='height', win=Window(...))
+27.7595 	EXP 	Created instruction_part7 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.03, italic=False, languageStyle='LTR', name='instruction_part7', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+0.0607 	INFO 	Keyboard events cleared
+0.0604 	EXP 	instruction_begin: height = 0.03
+0.0604 	EXP 	instruction_begin: height = 0.03
+0.0604 	EXP 	instruction_begin: height = 0.03
+0.0604 	EXP 	instruction_begin: text = 'Sie sehen nun die Hintergrundbilder aus\nder Aufgabe noch einmal.\nJedes Hintergrundbild wird 1,5 Sekunden\nlang gezeigt.\nSolange das Bild zu sehen ist, denken Sie bitte\nan die Bildsequenz, die zu diesem Hintergrundbild\n gehört.\n\n[Drücken Sie eine beliebige Taste, wenn Sie bereit sind.]'
+0.0604 	EXP 	instruction_begin: autoDraw = True
+1.7411 	DATA 	Mouse: Left button down, pos=(633,1055)
+1.8059 	DATA 	Mouse:  Left button up, pos=(633,1055)
+2.1455 	EXP 	Device response: <KeyPress from None: t=2.1209310999838635, value=r, duration=None>
+2.1461 	DATA 	Keypress: r
+2.2317 	EXP 	Device response: <KeyPress from None: t=2.1209310999838635, value=r, duration=0.09571510000387207>
+2.2482 	EXP 	instruction_begin: autoDraw = False
+2.2482 	EXP 	text_which_sequence: height = 0.03
+2.2482 	EXP 	text_which_sequence: height = 0.03
+2.2482 	EXP 	text_which_sequence: height = 0.03
+2.2482 	EXP 	text_which_sequence: text = 'Denken Sie an die zugehörige Bildsequenz!'
+2.2482 	EXP 	text_which_sequence: autoDraw = True
+2.3155 	EXP 	Device response: <KeyPress from None: t=2.3021871999953873, value=r, duration=None>
+2.3160 	DATA 	Keypress: r
+2.3837 	EXP 	Device response: <KeyPress from None: t=2.3021871999953873, value=r, duration=0.07960390002699569>
+2.5156 	EXP 	Device response: <KeyPress from None: t=2.5049362999852747, value=r, duration=None>
+2.5160 	DATA 	Keypress: r
+2.5813 	EXP 	Device response: <KeyPress from None: t=2.5049362999852747, value=r, duration=0.06710119999479502>
+2.6995 	EXP 	Device response: <KeyPress from None: t=2.6964061000035144, value=r, duration=None>
+2.6999 	DATA 	Keypress: r
+2.7819 	EXP 	Device response: <KeyPress from None: t=2.6964061000035144, value=r, duration=0.0690399999730289>
+3.1660 	EXP 	Device response: <KeyPress from None: t=3.1625450999708846, value=r, duration=None>
+3.1665 	DATA 	Keypress: r
+3.2481 	EXP 	Device response: <KeyPress from None: t=3.1625450999708846, value=r, duration=0.07120990002295002>
+3.7550 	EXP 	Imported sequences/context_localizer_00.xlsx as conditions, 108 conditions, 9 params
+3.7560 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'loc_trial': 1, 'reg_trial': 1, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.732, 'catch_onset': None, 'catch_trigger': None, 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+3.7642 	EXP 	text_which_sequence: autoDraw = False
+3.7642 	EXP 	fix_cross_before: foreColor = 'white'
+3.7642 	EXP 	fix_cross_before: autoDraw = True
+3.8976 	EXP 	Device response: <KeyPress from None: t=3.8845272000180557, value=r, duration=None>
+3.8981 	DATA 	Keypress: r
+3.9647 	EXP 	Device response: <KeyPress from None: t=3.8845272000180557, value=r, duration=0.0695669999695383>
+4.5693 	INFO 	Keyboard events cleared
+4.5692 	EXP 	fix_cross_before: autoDraw = False
+4.5692 	EXP 	fix_cross_before: autoDraw = False
+4.5692 	EXP 	image: ori = 0.0
+4.5692 	EXP 	image: image = 'stimuli/context_images/desert.png'
+4.5692 	EXP 	image: autoDraw = True
+6.4856 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'loc_trial': 2, 'reg_trial': 2, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/forest.png', 'image_seq_trigger': 2, 'context_name': 'forest', 'fix_cross_duration': 0.362, 'catch_onset': None, 'catch_trigger': None, 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+6.5008 	EXP 	image: autoDraw = False
+6.5008 	EXP 	fix_cross_before: foreColor = 'white'
+6.5008 	EXP 	fix_cross_before: autoDraw = True
+6.9337 	INFO 	Keyboard events cleared
+6.9335 	EXP 	fix_cross_before: autoDraw = False
+6.9335 	EXP 	fix_cross_before: autoDraw = False
+6.9335 	EXP 	image: ori = 0.0
+6.9335 	EXP 	image: image = 'stimuli/context_images/forest.png'
+6.9335 	EXP 	image: autoDraw = True
+8.2881 	EXP 	Device response: <KeyPress from None: t=8.275814299995545, value=r, duration=None>
+8.2886 	DATA 	Keypress: r
+8.4032 	EXP 	Device response: <KeyPress from None: t=8.275814299995545, value=r, duration=0.11968419997720048>
+8.8706 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'loc_trial': 3, 'reg_trial': 3, 'is_catch': 0, 'image_file_context': 'stimuli/context_images/desert.png', 'image_seq_trigger': 1, 'context_name': 'desert', 'fix_cross_duration': 0.389, 'catch_onset': None, 'catch_trigger': None, 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+8.8862 	EXP 	image: autoDraw = False
+8.8862 	EXP 	fix_cross_before: foreColor = 'red'
+8.8862 	EXP 	fix_cross_before: autoDraw = True
+9.2700 	INFO 	saved data to C:\sync_folder\TSRlearn-task\psychopy_exp_files\data\0_TSRlearn_context_image_presentation_2026-12-14_13h20.22.675.psydat
+9.2733 	INFO 	saved data to 'C:\\sync_folder\\TSRlearn-task\\psychopy_exp_files\\data\\0_TSRlearn_context_image_presentation_2026-12-14_13h20.22.675.csv'
+9.3256 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+9.4056 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+9.4057 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+9.4057 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.

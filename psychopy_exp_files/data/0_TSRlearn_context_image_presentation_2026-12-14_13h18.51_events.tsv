@@ -1,0 +1,5 @@
+subject	trial_type	block_name	sequence_name	route_num	trial_num	component_label	concept_label	concept_exemplar	onset	duration	type_of_stimulus	trigger_value	trigger_onset	trigger_delay	response_time	press_onset_est	response	response_meaning	expected_response	correct	distance_correct
+0	n/a	n/a	n/a	n/a	n/a	instruction_general_remembering	n/a	n/a	0.03311453335530435	1.3579328666596362	instructions	94	0.03910250001354143	0.00598796665823708	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	start_context_img_pres	n/a	n/a	0.03910250001354143	0.0	trigger	94	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	prompt_question	n/a	n/a	1.40721840003971	0.0	trigger	41	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	prompt_remember_sequence	n/a	n/a	1.4073891667105878	1.4991648999857716	prompt	41	1.40721840003971	-0.0001707666708776756	n/a	n/a	n/a	n/a	n/a	n/a	n/a

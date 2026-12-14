@@ -1,0 +1,17 @@
+subject	trial_type	block_name	sequence_name	route_num	trial_num	component_label	concept_label	concept_exemplar	onset	duration	type_of_stimulus	trigger_value	trigger_onset	trigger_delay	response_time	press_onset_est	response	response_meaning	expected_response	correct	distance_correct
+0	n/a	n/a	n/a	n/a	n/a	instruction_general_remembering	n/a	n/a	0.033041133320269485	2.1844270666401524	instructions	94	0.046120199956931174	0.013079066636661689	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	start_context_img_pres	n/a	n/a	0.046120199956931174	0.0	trigger	94	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	prompt_question	n/a	n/a	2.2338139999774285	0.0	trigger	41	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	prompt_remember_sequence	n/a	n/a	2.233852066627393	1.483877833346681	prompt	41	2.2338139999774285	-3.806664996464093e-05	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	fixcross	n/a	n/a	3.749839299998712	0.0	trigger	30	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	0	fix_cross_trial_start	n/a	n/a	3.7506725333010156	0.7339586333216479	fix_cross	30	3.749839299998712	-0.0008332333023037819	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	0	image_context_remember	n/a	n/a	4.534631166622663	1.9365281333293147	image	1	4.554831999994349	0.020200833371685434	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	context_img	n/a	n/a	4.554831999994349	0.0	trigger	1	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	fixcross	n/a	n/a	6.4865267999703065	0.0	trigger	30	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	1	fix_cross_trial_start	n/a	n/a	6.4876650666158335	0.3686108000110835	fix_cross	30	6.4865267999703065	-0.0011382666455270751	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	1	image_context_remember	n/a	n/a	6.906275866626917	1.9497767333368152	image	2	6.919227999984287	0.012952133357369888	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	context_img	n/a	n/a	6.919227999984287	0.0	trigger	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	n/a	trigger	n/a	n/a	8.388903699989896	0.0	trigger	128	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	1	catch_response	n/a	n/a	8.856105299957562	0.0	catch_resp	n/a	n/a	n/a	1.34212759998627	n/a	1	false_alarm	0	0	n/a
+0	n/a	n/a	n/a	n/a	n/a	feedback_red	n/a	n/a	8.871836499951314	0.0	trigger	50	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+0	n/a	n/a	n/a	n/a	2	fix_cross_trial_start	n/a	n/a	8.872502366666838	n/a	fix_cross	50	8.871836499951314	-0.0006658667155239328	n/a	n/a	n/a	n/a	n/a	n/a	n/a
