@@ -7,7 +7,7 @@
     <Param val="u'data/%s_%s_%s' % (expInfo['participant'], expName, expInfo['date'])" valType="code" updates="None" name="Data filename"/>
     <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
     <Param val="Thank you for your patience." valType="str" updates="None" name="End Message"/>
-    <Param val="{'participant':'f&quot;{randint(0, 999999):06.0f}&quot;', 'session':'001'}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="{'participant': '0'}" valType="code" updates="None" name="Experiment info"/>
     <Param val="True" valType="bool" updates="None" name="Force stereo"/>
     <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
     <Param val="" valType="str" updates="None" name="HTML path"/>
@@ -25,7 +25,7 @@
     <Param val="False" valType="bool" updates="None" name="Show mouse"/>
     <Param val="height" valType="str" updates="None" name="Units"/>
     <Param val="" valType="str" updates="None" name="Use version"/>
-    <Param val="(1024, 768)" valType="list" updates="None" name="Window size (pixels)"/>
+    <Param val="[1536, 864]" valType="list" updates="None" name="Window size (pixels)"/>
     <Param val="none" valType="str" updates="None" name="backgroundFit"/>
     <Param val="" valType="str" updates="None" name="backgroundImg"/>
     <Param val="avg" valType="str" updates="None" name="blendMode"/>
@@ -56,7 +56,7 @@
     <Param val="PsychToolbox" valType="str" updates="None" name="keyboardBackend"/>
     <Param val="info" valType="code" updates="None" name="logging level"/>
     <Param val="True" valType="bool" updates="None" name="measureFrameRate"/>
-    <Param val="MIDDLE_BUTTON" valType="list" updates="None" name="mgBlink"/>
+    <Param val="('MIDDLE_BUTTON',)" valType="list" updates="None" name="mgBlink"/>
     <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove"/>
     <Param val="0.5" valType="num" updates="None" name="mgSaccade"/>
     <Param val="neon.local" valType="str" updates="None" name="plCompanionAddress"/>
@@ -122,6 +122,45 @@
         <Param val="" valType="code" updates="None" name="validator"/>
         <Param val="" valType="num" updates="constant" name="wrapWidth"/>
       </TextComponent>
+      <CodeComponent name="set_trigger_reststate" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="bids.trigger(trigger_numbers_dict[&quot;rest state start&quot;], {&quot;label&quot;: &quot;rest_start&quot;, &quot;on_flip&quot;: false});&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="bids.trigger(trigger_numbers_dict[&quot;rest state start&quot;], label=&quot;rest_start&quot;, on_flip=False)" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="bids.trigger(trigger_numbers_dict[&quot;rest state end&quot;], {&quot;label&quot;: &quot;rest_end&quot;, &quot;on_flip&quot;: false});&amp;#10;core.wait(0.005);&amp;#10;" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="bids.trigger(trigger_numbers_dict[&quot;rest state end&quot;], label=&quot;rest_end&quot;, on_flip=False)&amp;#10;core.wait(0.005)" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="set_trigger_reststate" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <SoundComponent name="sound_end_rest_2" plugin="None">
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="True" valType="bool" updates="constant" name="hamming"/>
+        <Param val="1" valType="code" updates="None" name="latencyClass"/>
+        <Param val="sound_end_rest_2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="str" updates="None" name="resample"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="A" valType="str" updates="set every repeat" name="sound"/>
+        <Param val="5.0" valType="str" updates="None" name="speakerIndex"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="rest_dur" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1" valType="num" updates="constant" name="volume"/>
+      </SoundComponent>
       <CodeComponent name="set_trigger_endexp" plugin="None">
         <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
@@ -138,23 +177,6 @@
         <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
         <Param val="False" valType="bool" updates="None" name="disabled"/>
         <Param val="set_trigger_endexp" valType="code" updates="None" name="name"/>
-      </CodeComponent>
-      <CodeComponent name="set_trigger_reststate" plugin="None">
-        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
-        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
-        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
-        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
-        <Param val="bids.trigger(trigger_numbers_dict[&quot;rest state start&quot;], {&quot;label&quot;: &quot;rest_start&quot;, &quot;on_flip&quot;: false});&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
-        <Param val="bids.trigger(trigger_numbers_dict[&quot;rest state start&quot;], label=&quot;rest_start&quot;, on_flip=False)" valType="extendedCode" updates="constant" name="Begin Routine"/>
-        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
-        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
-        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
-        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
-        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
-        <Param val="bids.trigger(trigger_numbers_dict[&quot;rest state end&quot;], {&quot;label&quot;: &quot;rest_end&quot;, &quot;on_flip&quot;: false});&amp;#10;" valType="extendedCode" updates="constant" name="End JS Routine"/>
-        <Param val="bids.trigger(trigger_numbers_dict[&quot;rest state end&quot;], label=&quot;rest_end&quot;, on_flip=False)" valType="extendedCode" updates="constant" name="End Routine"/>
-        <Param val="False" valType="bool" updates="None" name="disabled"/>
-        <Param val="set_trigger_reststate" valType="code" updates="None" name="name"/>
       </CodeComponent>
     </Routine>
     <Routine name="exp_settings">
@@ -192,8 +214,8 @@
         <Param val="functions_imports" valType="code" updates="None" name="name"/>
       </CodeComponent>
       <CodeComponent name="exp_settings" plugin="None">
-        <Param val="&amp;#10;&amp;#10;# response - key mapping&amp;#10;left_key = 'g'&amp;#10;right_key = 'b'&amp;#10;center_key = 'r'&amp;#10;down_key = 'y'&amp;#10;&amp;#10;possible_keys = [left_key, right_key, center_key, down_key]&amp;#10;&amp;#10;# language for instruction&amp;#10;language = 'german' # 'english', 'french' or 'german' &amp;#10;&amp;#10;font_name = &quot;Sans Sherif&quot;&amp;#10;&amp;#10;rest_dur = 300" valType="extendedCode" updates="constant" name="Before Experiment"/>
-        <Param val="left_key = &quot;g&quot;;&amp;#10;right_key = &quot;b&quot;;&amp;#10;center_key = &quot;r&quot;;&amp;#10;down_key = &quot;y&quot;;&amp;#10;possible_keys = [left_key, right_key, center_key, down_key];&amp;#10;language = &quot;german&quot;;&amp;#10;font_name = &quot;Sans Sherif&quot;;&amp;#10;rest_dur = 300;&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="&amp;#10;&amp;#10;# response - key mapping&amp;#10;left_key = 'g'&amp;#10;right_key = 'b'&amp;#10;center_key = 'r'&amp;#10;down_key = 'y'&amp;#10;&amp;#10;possible_keys = [left_key, right_key, center_key, down_key]&amp;#10;&amp;#10;# language for instruction&amp;#10;language = 'german' # 'english', 'french' or 'german' &amp;#10;&amp;#10;font_name = &quot;Sans Sherif&quot;&amp;#10;&amp;#10;rest_dur = 60*4" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="left_key = &quot;g&quot;;&amp;#10;right_key = &quot;b&quot;;&amp;#10;center_key = &quot;r&quot;;&amp;#10;down_key = &quot;y&quot;;&amp;#10;possible_keys = [left_key, right_key, center_key, down_key];&amp;#10;language = &quot;german&quot;;&amp;#10;font_name = &quot;Sans Sherif&quot;;&amp;#10;rest_dur = (60 * 4);&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
         <Param val="&amp;#10;&amp;#10;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
@@ -228,8 +250,8 @@
       <CodeComponent name="set_trigger_numbers" plugin="None">
         <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
-        <Param val="&amp;#10;# define which trigger numbers to send&amp;#10;trigger_numbers_dict = {&amp;#10;&quot;start/end&quot;: 255,&amp;#10;&quot;rest state start&quot;: 160,&amp;#10;&quot;rest state end&quot;: 161,&amp;#10;}" valType="extendedCode" updates="constant" name="Begin Experiment"/>
-        <Param val="trigger_numbers_dict = {&quot;start/end&quot;: 255, &quot;rest state start&quot;: 160, &quot;rest state end&quot;: 161};&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="&amp;#10;# define which trigger numbers to send&amp;#10;#trigger_numbers_dict = {&amp;#10;#&quot;start/end&quot;: 255,&amp;#10;#&quot;rest state start&quot;: 160,&amp;#10;#&quot;rest state end&quot;: 161,&amp;#10;#}&amp;#10;&amp;#10;trigger_numbers_dict = {&amp;#10;&quot;start/end&quot;: 91,&amp;#10;&quot;rest state start&quot;: 80,&amp;#10;&quot;rest state end&quot;: 81,&amp;#10;}" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="trigger_numbers_dict = {&quot;start/end&quot;: 91, &quot;rest state start&quot;: 80, &quot;rest state end&quot;: 81};&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
         <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
@@ -330,7 +352,7 @@
         <Param val="" valType="code" updates="None" name="durationEstim"/>
         <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
         <Param val="continue_button" valType="code" updates="None" name="name"/>
-        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="release" valType="str" updates="constant" name="registerOn"/>
         <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="None" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
@@ -391,8 +413,8 @@
         <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
         <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
-        <Param val="if ((language === &quot;german&quot;)) {&amp;#10;    instruction_rest2.text = &quot;Dr\u00fccken Sie eine beliebige Taste und schlie\u00dfen Sie dann die Augen.\nLassen Sie Ihre Gedanken frei schweifen.\n\nWir sagen Ihnen Bescheid, wenn die 5 Minuten vorbei sind.\n[Dr\u00fccken Sie eine beliebige Taste, um die Ruhephase zu beginnen.]&quot;;&amp;#10;}&amp;#10;if ((language === &quot;english&quot;)) {&amp;#10;    instruction_rest2.text = &quot;Press any key, then close your eyes.\nLet your thoughts wander freely.\n\nWe will let you know when the 5 minutes are over.\n[Press any key to begin the rest period.]&quot;;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
-        <Param val="if language == &quot;german&quot;: &amp;#10;    instruction_rest2.text = (&amp;#10;         &quot;Drücken Sie eine beliebige Taste und schließen Sie dann die Augen.\n&quot;&amp;#10;    &quot;Lassen Sie Ihre Gedanken frei schweifen.\n&quot;&amp;#10;    &quot;\n&quot;&amp;#10;    &quot;Wir sagen Ihnen Bescheid, wenn die 5 Minuten vorbei sind.&quot;&amp;#10;    &quot;\n&quot;&amp;#10;    &quot;[Drücken Sie eine beliebige Taste, um die Ruhephase zu beginnen.]&quot;&amp;#10;    )&amp;#10;    &amp;#10;if language == &quot;english&quot;: &amp;#10;        instruction_rest2.text = (&amp;#10;        &quot;Press any key, then close your eyes.\n&quot;&amp;#10;    &quot;Let your thoughts wander freely.\n&quot;&amp;#10;    &quot;\n&quot;&amp;#10;    &quot;We will let you know when the 5 minutes are over.&quot;&amp;#10;    &quot;\n&quot;&amp;#10;    &quot;[Press any key to begin the rest period.]&quot;&amp;#10;    )&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="if ((language === &quot;german&quot;)) {&amp;#10;    instruction_rest2.text = &quot;Dr\u00fccken Sie eine beliebige Taste und schlie\u00dfen Sie dann die Augen.\nLassen Sie Ihre Gedanken frei schweifen.\n\nSie werden einen Ton h\u00f6ren, wenn die 5 Minuten vorbei sind.\nDann \u00f6ffnen Sie bitte Ihre Augen wieder.\n[Dr\u00fccken Sie eine beliebige Taste, um die Ruhephase zu beginnen.]&quot;;&amp;#10;}&amp;#10;if ((language === &quot;english&quot;)) {&amp;#10;    instruction_rest2.text = &quot;Press any key, then close your eyes.\nLet your thoughts wander freely.\n\nYou will hear a sound when the 5 minutes are over.\nThen you can open your eyes again.\n[Press any key to begin the rest period.]&quot;;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="if language == &quot;german&quot;: &amp;#10;    instruction_rest2.text = (&amp;#10;         &quot;Drücken Sie eine beliebige Taste und schließen Sie dann die Augen.\n&quot;&amp;#10;    &quot;Lassen Sie Ihre Gedanken frei schweifen.\n&quot;&amp;#10;    &quot;\n&quot;&amp;#10;    &quot;Sie werden einen Ton hören, wenn die 5 Minuten vorbei sind.\n&quot;&amp;#10;    &quot;Dann öffnen Sie bitte Ihre Augen wieder.&quot;&amp;#10;    &quot;\n&quot;&amp;#10;    &quot;[Drücken Sie eine beliebige Taste, um die Ruhephase zu beginnen.]&quot;&amp;#10;    )&amp;#10;    &amp;#10;if language == &quot;english&quot;: &amp;#10;        instruction_rest2.text = (&amp;#10;        &quot;Press any key, then close your eyes.\n&quot;&amp;#10;    &quot;Let your thoughts wander freely.\n&quot;&amp;#10;    &quot;\n&quot;&amp;#10;    &quot;You will hear a sound when the 5 minutes are over.\n&quot;&amp;#10;    &quot;Then you can open your eyes again.&quot;&amp;#10;    &quot;\n&quot;&amp;#10;    &quot;[Press any key to begin the rest period.]&quot;&amp;#10;    )&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
         <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
         <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
         <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
@@ -412,7 +434,7 @@
         <Param val="" valType="code" updates="None" name="durationEstim"/>
         <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
         <Param val="continue_button_2" valType="code" updates="None" name="name"/>
-        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="release" valType="str" updates="constant" name="registerOn"/>
         <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
         <Param val="" valType="code" updates="None" name="startEstim"/>
         <Param val="time (s)" valType="str" updates="None" name="startType"/>
